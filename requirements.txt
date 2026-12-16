@@ -1,0 +1,7 @@
+numpy
+scipy
+torch
+matplotlib
+pandas
+imageio
+# SUMO experiments: SUMO 1.25 (sumo, netconvert) and $SUMO_HOME/tools on PYTHONPATH for traci
